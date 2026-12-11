@@ -17,7 +17,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 # APP CONFIGURATION
 # ------------------------------------------------------------
 BASE_DIR = Path(__file__).resolve().parent
-DATA_PATH = "coconut_GTMAC_CCD_30runs.csv"
+DATA_PATH = BASE_DIR / "coconut_GTMAC_CCD_30runs.csv"
 FEATURES = ["pH", "Adsorbent_dose_g_per_100mL", "Initial_fluoride_mg_L", "Contact_time_min"]
 TARGET = "Observed_removal_percent"
 
